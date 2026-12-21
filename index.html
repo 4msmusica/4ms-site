@@ -840,7 +840,7 @@
   .social-fixed a.social-cta.is-hidden{opacity:0;pointer-events:none;}
   .social-fixed a[data-label]::after{content:attr(data-label);position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);background:var(--white);color:var(--black);font-size:13px;font-weight:600;padding:8px 14px;border-radius:20px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 8px 24px rgba(0,0,0,.3);}
   .social-fixed a[data-label]:hover::after,.social-fixed a[data-label]:focus-visible::after{opacity:1;}
-  @media (max-width:900px){.social-fixed{display:flex;top:auto;bottom:84px;right:24px;transform:none;}.social-fixed a:not(.social-cta){display:none;}.social-fixed a.social-cta{width:52px;height:52px;box-shadow:0 8px 24px rgba(0,0,0,.35);}.social-fixed a[data-label]::after{display:none;}}
+  @media (max-width:900px){.social-fixed{display:flex;top:auto;bottom:84px;right:24px;transform:none;}.social-fixed{gap:8px;right:14px;}.social-fixed a:not(.social-cta){width:40px;height:40px;background:rgba(20,20,20,.92);}.social-fixed a.social-cta{width:52px;height:52px;box-shadow:0 8px 24px rgba(0,0,0,.35);}.social-fixed a[data-label]::after{display:none;}}
   .footer-nav button{background:none;border:none;color:var(--gray);padding:12px 0;font-size:13px;cursor:pointer;font-family:inherit;}
   .footer-nav button:hover{color:var(--white);}
   .footer-nav button[hidden]{display:none;}
@@ -2603,7 +2603,7 @@ document.querySelectorAll('.nl-form').forEach(form=>{
     f.src = CONFIG.beehiivEmbedUrl;
     f.title = 'Inscrição na newsletter do 4Ms';
     f.setAttribute('scrolling','no');
-    const wr = document.createElement('div'); wr.className = 'nl-embed'; wr.style.cssText = 'position:relative;width:100%;max-width:460px;height:54px;overflow:hidden;border-radius:12px;background:#fff;'; f.style.cssText = 'position:absolute;top:-78px;left:-78px;width:calc(100% + 156px);max-width:none;height:220px;border:0;display:block;color-scheme:light;background:#fff;'; wr.appendChild(f);
+    const wr = document.createElement('div'); wr.className = 'nl-embed'; wr.style.cssText = 'position:relative;width:100%;max-width:400px;height:54px;overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);'; f.style.cssText = 'position:absolute;top:-78px;left:-78px;width:calc(100% + 156px);max-width:none;height:220px;border:0;display:block;color-scheme:light;background:#fff;'; wr.appendChild(f);
     form.replaceWith(wr);
     return;
   }
